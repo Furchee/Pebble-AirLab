@@ -1,0 +1,36 @@
+{
+  "name": "airlab-watch",
+  "author": "Furchee",
+  "version": "1.0.1",
+  "dependencies": {},
+  "pebble": {
+    "displayName": "AirLab",
+    "uuid": "bd451bf9-b749-41fb-8843-cd300bd25d06",
+    "sdkVersion": "3",
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "LINK",
+      "BATTERY",
+      "SPAN",
+      "VALUES",
+      "HISTORY"
+    ],
+    "resources": {
+      "media": []
+    },
+    "companionApp": {
+      "android": {
+        "apps": [
+          {
+            "package": "com.furchee.airlabcompanion"
+          }
+        ]
+      }
+    }
+  }
+}
